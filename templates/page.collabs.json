@@ -1,0 +1,31 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collabs": {
+      "type": "apps",
+      "blocks": {
+        "d19e0a7b-f987-45ac-9e59-8e46ee6b0d1c": {
+          "type": "shopify://apps/collabs/blocks/application-page/54758706-9f25-4fa9-a553-64720a4c998b",
+          "settings": {
+            "heading": "Join the VISCO community"
+          }
+        }
+      },
+      "block_order": [
+        "d19e0a7b-f987-45ac-9e59-8e46ee6b0d1c"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "collabs"
+  ]
+}
